@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 0c9c07b77be216e429e3f1e17ce0e64b
+guid: 8f46bad83ae146e43a326fc7e14ef8ed
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -48,7 +48,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 7.8
+  spritePixelsToUnits: 475
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -110,13 +110,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Hazards_0
+      name: Tiles 1_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 50
-        width: 7
-        height: 9
+        x: 158
+        y: 3454
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -124,20 +124,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 590b7b61a6b612d46a6bc3108731638f
-      internalID: 258335165
+      spriteID: 75137d719f577ef4bb5a713e8fdb54fe
+      internalID: -244698011
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Hazards_1
+      name: Tiles 1_1
       rect:
         serializedVersion: 2
-        x: 12
-        y: 50
-        width: 7
-        height: 9
+        x: 766
+        y: 3454
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -145,20 +145,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7ab076d60cc19f143900fea47d6c4030
-      internalID: 700311339
+      spriteID: cda7d819767e90444803ace3d284d73b
+      internalID: 569640674
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Hazards_2
+      name: Tiles 1_2
       rect:
         serializedVersion: 2
-        x: 20
-        y: 50
-        width: 7
-        height: 9
+        x: 1374
+        y: 3454
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -166,20 +166,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2065093beae3f5740af33a246d5f8296
-      internalID: 1184720994
+      spriteID: 47d2759a8e43db145a15ff18db9942b8
+      internalID: -1485545768
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Hazards_3
+      name: Tiles 1_3
       rect:
         serializedVersion: 2
-        x: 36
-        y: 39
-        width: 23
-        height: 23
+        x: 158
+        y: 2782
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -187,20 +187,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5aad9cd5341bb64429cd42fac5bcfb78
-      internalID: -1925819180
+      spriteID: 683bf529e4c63214592a2e4d081f7b0e
+      internalID: 1751970577
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Hazards_4
+      name: Tiles 1_4
       rect:
         serializedVersion: 2
-        x: 4
-        y: 6
-        width: 23
-        height: 23
+        x: 766
+        y: 2782
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -208,20 +208,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ea511dcd5e66d004d9c0ccd050a19431
-      internalID: 1690656519
+      spriteID: e7be2c694067f104e8b7af9f8f84734c
+      internalID: -1697567972
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Hazards_5
+      name: Tiles 1_5
       rect:
         serializedVersion: 2
-        x: 34
-        y: 22
-        width: 8
-        height: 8
+        x: 1374
+        y: 2782
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -229,20 +229,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 17818e40614837e4785b9e7e5ba343ff
-      internalID: -1685409603
+      spriteID: 2fffbbcbb59e4c443aa19e915624c564
+      internalID: -1648924029
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Hazards_6
+      name: Tiles 1_6
       rect:
         serializedVersion: 2
-        x: 44
-        y: 22
-        width: 8
-        height: 8
+        x: 158
+        y: 2174
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -250,20 +250,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bd41a2c4857d24f4cbe94ed32eb1b775
-      internalID: -1225570919
+      spriteID: f0fc7f0b30e1a0b46a90cb497f27de8c
+      internalID: -116189095
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Hazards_7
+      name: Tiles 1_7
       rect:
         serializedVersion: 2
-        x: 54
-        y: 22
-        width: 8
-        height: 8
+        x: 766
+        y: 2174
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -271,20 +271,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ddafd231b1632ae46b31cdc6293dd408
-      internalID: -1844006770
+      spriteID: a1ff095d065452f4a9875e76c6d63e8d
+      internalID: 736684732
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Hazards_8
+      name: Tiles 1_8
       rect:
         serializedVersion: 2
-        x: 34
-        y: 12
-        width: 8
-        height: 8
+        x: 1374
+        y: 2174
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -292,20 +292,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7e1cff70f752c794f8851a3c9adc1ec6
-      internalID: -2083514986
+      spriteID: 46160993527e74d40a8a7cfb28524a47
+      internalID: 1436171195
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Hazards_9
+      name: Tiles 1_9
       rect:
         serializedVersion: 2
-        x: 44
-        y: 12
-        width: 8
-        height: 8
+        x: 158
+        y: 1406
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -313,20 +313,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5a5b6bd3bad06cc468012a2d3462088d
-      internalID: 1502670391
+      spriteID: 2e69a9a9ec7597d4fa599b276a0a8689
+      internalID: -1997951447
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Hazards_10
+      name: Tiles 1_10
       rect:
         serializedVersion: 2
-        x: 54
-        y: 12
-        width: 8
-        height: 8
+        x: 862
+        y: 1406
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -334,20 +334,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a21eb6af61fbbbe4e92e29a38f32e9d7
-      internalID: -382107894
+      spriteID: b1ec0bb8607ba2e4c8de9c8ce69503f0
+      internalID: -1325537381
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Hazards_11
+      name: Tiles 1_11
       rect:
         serializedVersion: 2
-        x: 34
-        y: 2
-        width: 8
-        height: 8
+        x: 1470
+        y: 1406
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -355,20 +355,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ceb9324cbb5f154449662f7e1ddb474c
-      internalID: 1134048018
+      spriteID: 1f7ab1d892247f248836225012cbc796
+      internalID: -1145171267
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Hazards_12
+      name: Tiles 1_12
       rect:
         serializedVersion: 2
-        x: 44
-        y: 2
-        width: 8
-        height: 8
+        x: 158
+        y: 766
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -376,29 +376,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0b080001d071f6743baea36baa667341
-      internalID: 1993881928
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Hazards_13
-      rect:
-        serializedVersion: 2
-        x: 54
-        y: 2
-        width: 8
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 4a212a4a254341544ba479dc30a6ea6b
-      internalID: -1657791311
+      spriteID: feb13d7cd35bb2f4e90bee018cb541a0
+      internalID: -521532560
       vertices: []
       indices: 
       edges: []
@@ -414,20 +393,19 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      Hazards_0: 258335165
-      Hazards_1: 700311339
-      Hazards_10: -382107894
-      Hazards_11: 1134048018
-      Hazards_12: 1993881928
-      Hazards_13: -1657791311
-      Hazards_2: 1184720994
-      Hazards_3: -1925819180
-      Hazards_4: 1690656519
-      Hazards_5: -1685409603
-      Hazards_6: -1225570919
-      Hazards_7: -1844006770
-      Hazards_8: -2083514986
-      Hazards_9: 1502670391
+      Tiles 1_0: -244698011
+      Tiles 1_1: 569640674
+      Tiles 1_10: -1325537381
+      Tiles 1_11: -1145171267
+      Tiles 1_12: -521532560
+      Tiles 1_2: -1485545768
+      Tiles 1_3: 1751970577
+      Tiles 1_4: -1697567972
+      Tiles 1_5: -1648924029
+      Tiles 1_6: -116189095
+      Tiles 1_7: 736684732
+      Tiles 1_8: 1436171195
+      Tiles 1_9: -1997951447
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
