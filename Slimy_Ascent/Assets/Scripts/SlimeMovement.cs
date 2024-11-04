@@ -5,32 +5,54 @@ using UnityEngine.InputSystem;
 
 public class SlimeMovement : MonoBehaviour
 {
-    [SerializeField] float movementSpeed = 10f;
+    public Rigidbody2D rb;
+    [Header("Movement")]
+    public float movementSpeed = 5f;
+    float horizontalMovement;
 
-    Vector2 moveInput;
-    Rigidbody2D myRigidbody;
+    [Header("Jump")]
+    public float jumpPower = 10f;
+    
+    [Header("Ground Check")]
+    public Transform groundCheckPos;
+    public Vector2 groundCheckSize = new Vector2(0.5f, 0.5f);
+    public LayerMask groundLayer;
 
     void Start()
     {
-        myRigidbody = GetComponent<Rigidbody2D>();
+
     }
 
     void Update()
     {
-        Run();
+        rb.velocity = new Vector2(horizontalMovement * movementSpeed, rb.velocity.y);
     }
 
-    void OnMove(InputValue value)
+    public void Move(InputAction.CallbackContext context)
     {
-        moveInput = value.Get<Vector2>();
-        Debug.Log(moveInput);
+        horizontalMovement = context.ReadValue<Vector2>().x;
+
     }
 
-    void Run()
+    public void Jump(InputAction.CallbackContext context)
     {
-        Vector2 playerVelocity = new Vector2 (moveInput.x * movementSpeed, myRigidbody.velocity.y);
-        myRigidbody.velocity = playerVelocity;
+        if (context.performed)
+        {
+            //hold for full power
+            rb.velocity = new Vector2(rb.velocity.x, jumpPower);
+        }
+        else if (context.canceled)
+        {
+            //tap for bit of power
+            rb.velocity = new Vector2(rb.velocity.x, rb.velocity.y*0.5f);
+        }
+
     }
 
+    private void OnDrawGizmosSelected() {
+
+        Gizmos.color = Color.white;
+        Gizmos.DrawWireCube(groundCheckPos.position, groundCheckSize);
+    }   
 }
 
