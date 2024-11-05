@@ -8,6 +8,6 @@ public class FairyMovement : MonoBehaviour
 
     void Update()
     {
-        transform.position = theSlime.transform.position + new Vector3 (-1, 1, 0);
+        transform.position = theSlime.transform.position + new Vector3 (-0.5f, 0.5f, 0);
     }
 }
