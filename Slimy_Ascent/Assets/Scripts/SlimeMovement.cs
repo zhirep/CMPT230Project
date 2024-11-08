@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class SlimeMovement : MonoBehaviour
 {
@@ -21,6 +22,7 @@ public class SlimeMovement : MonoBehaviour
     Animator myAnimator;
     CapsuleCollider2D myBodyCollider; 
     bool isAlive = true;
+    float loadDelay = 0.5f;
 
     void Start()
     {
@@ -90,7 +92,13 @@ public class SlimeMovement : MonoBehaviour
         if (myBodyCollider.IsTouchingLayers(LayerMask.GetMask("Water"))) {
             isAlive = false;
             Debug.Log("You died");
+            Invoke("ReloadScene", loadDelay);
         }
+
+    }
+
+    void ReloadScene() {
+        SceneManager.LoadScene(0);
     }
 }
 

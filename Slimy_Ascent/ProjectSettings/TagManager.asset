@@ -8,11 +8,11 @@ TagManager:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - Ground
+  - Background
   - Water
   - UI
-  - 
-  - 
+  - Ground
+  - Slime
   - 
   - 
   - 
@@ -41,9 +41,18 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Background
+    uniqueID: 1700786545
+    locked: 0
   - name: Ground
     uniqueID: 3825931495
     locked: 0
   - name: Water
     uniqueID: 801713259
+    locked: 0
+  - name: Spikes
+    uniqueID: 2522227863
+    locked: 0
+  - name: Slime
+    uniqueID: 4084245947
     locked: 0
