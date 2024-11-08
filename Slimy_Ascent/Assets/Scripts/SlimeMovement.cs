@@ -18,14 +18,23 @@ public class SlimeMovement : MonoBehaviour
     public Vector2 groundCheckSize = new Vector2(0.5f, 0.5f);
     public LayerMask groundLayer;
 
+    Animator myAnimator;
+    CapsuleCollider2D myBodyCollider; 
+    bool isAlive = true;
+
     void Start()
     {
-
+        myAnimator = GetComponent<Animator>();
+        myBodyCollider = GetComponent<CapsuleCollider2D>();
     }
 
     void Update()
     {
+        if (!isAlive) {return;}
         rb.velocity = new Vector2(horizontalMovement * movementSpeed, rb.velocity.y);
+        Run();
+        FlipSprite();
+        Die();
     }
 
     public void Move(InputAction.CallbackContext context)
@@ -36,16 +45,22 @@ public class SlimeMovement : MonoBehaviour
 
     public void Jump(InputAction.CallbackContext context)
     {
-        if (context.performed)
-        {
-            //hold for full power
-            rb.velocity = new Vector2(rb.velocity.x, jumpPower);
-        }
-        else if (context.canceled)
-        {
-            //tap for bit of power
-            rb.velocity = new Vector2(rb.velocity.x, rb.velocity.y*0.5f);
-        }
+        if (!isAlive) {return;}
+
+        if (myBodyCollider.IsTouchingLayers(LayerMask.GetMask("Ground"))){
+
+            if (context.performed)
+            {
+                //hold for full power
+                rb.velocity = new Vector2(rb.velocity.x, jumpPower);
+            }
+            else if (context.canceled)
+            {
+                //tap for bit of power
+                rb.velocity = new Vector2(rb.velocity.x, rb.velocity.y*0.5f);
+            }
+
+            myAnimator.SetTrigger("Jumped");}
 
     }
 
@@ -54,5 +69,28 @@ public class SlimeMovement : MonoBehaviour
         Gizmos.color = Color.white;
         Gizmos.DrawWireCube(groundCheckPos.position, groundCheckSize);
     }   
+
+    void FlipSprite()
+    {
+        bool playerHasHorizontalSpeed = Mathf.Abs(rb.velocity.x) > Mathf.Epsilon;
+
+        if (playerHasHorizontalSpeed)
+        {
+            transform.localScale = new Vector2 (Mathf.Sign(rb.velocity.x), 1f);
+        }
+    }
+
+    void Run()
+    {
+        bool playerHasHorizontalSpeed = Mathf.Abs(rb.velocity.x) > Mathf.Epsilon;
+        myAnimator.SetBool("isWalking", playerHasHorizontalSpeed);
+    }
+
+    void Die() {
+        if (myBodyCollider.IsTouchingLayers(LayerMask.GetMask("Water"))) {
+            isAlive = false;
+            Debug.Log("You died");
+        }
+    }
 }
 
