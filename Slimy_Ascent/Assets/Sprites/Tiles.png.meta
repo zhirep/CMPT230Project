@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: e036c5d4e656237489d69187c842c074
+guid: 077f0f3f20d03df4fa420dab1d6c0583
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -34,7 +34,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -48,7 +48,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 31
+  spritePixelsToUnits: 475
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,17 +93,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: temp_tiles - Copy_0
+      name: Tiles 1_0
       rect:
         serializedVersion: 2
-        x: 32
-        y: 80
-        width: 32
-        height: 32
+        x: 158
+        y: 3454
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -111,20 +124,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2772f1b633cf72c46b982e24f3e987c8
-      internalID: 1784834504
+      spriteID: 75137d719f577ef4bb5a713e8fdb54fe
+      internalID: -244698011
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: temp_tiles - Copy_1
+      name: Tiles 1_1
       rect:
         serializedVersion: 2
-        x: 80
-        y: 80
-        width: 32
-        height: 32
+        x: 766
+        y: 3454
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -132,20 +145,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8c31008828d7ca142924084bc8448bc5
-      internalID: 428597244
+      spriteID: cda7d819767e90444803ace3d284d73b
+      internalID: 569640674
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: temp_tiles - Copy_2
+      name: Tiles 1_2
       rect:
         serializedVersion: 2
-        x: 128
-        y: 80
-        width: 32
-        height: 32
+        x: 1374
+        y: 3454
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -153,20 +166,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7f83076a740fb5b4d87243912a7498af
-      internalID: -1221316801
+      spriteID: 47d2759a8e43db145a15ff18db9942b8
+      internalID: -1485545768
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: temp_tiles - Copy_3
+      name: Tiles 1_3
       rect:
         serializedVersion: 2
-        x: 176
-        y: 80
-        width: 32
-        height: 32
+        x: 158
+        y: 2782
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -174,20 +187,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6609027af734c594484fa462a117fbe7
-      internalID: 1320010207
+      spriteID: 683bf529e4c63214592a2e4d081f7b0e
+      internalID: 1751970577
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: temp_tiles - Copy_4
+      name: Tiles 1_4
       rect:
         serializedVersion: 2
-        x: 32
-        y: 32
-        width: 32
-        height: 32
+        x: 766
+        y: 2782
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -195,20 +208,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2bc92fb30a7f7d944934c19a67af2fca
-      internalID: 1846610632
+      spriteID: e7be2c694067f104e8b7af9f8f84734c
+      internalID: -1697567972
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: temp_tiles - Copy_5
+      name: Tiles 1_5
       rect:
         serializedVersion: 2
-        x: 80
-        y: 32
-        width: 32
-        height: 32
+        x: 1374
+        y: 2782
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -216,20 +229,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8bad24a41a3e91f46887347f4dffc446
-      internalID: -688876269
+      spriteID: 2fffbbcbb59e4c443aa19e915624c564
+      internalID: -1648924029
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: temp_tiles - Copy_6
+      name: Tiles 1_6
       rect:
         serializedVersion: 2
-        x: 128
-        y: 32
-        width: 32
-        height: 32
+        x: 158
+        y: 2174
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -237,20 +250,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b9d75afa6e0aad54abeba98a699b4928
-      internalID: -491436603
+      spriteID: f0fc7f0b30e1a0b46a90cb497f27de8c
+      internalID: -116189095
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: temp_tiles - Copy_7
+      name: Tiles 1_7
       rect:
         serializedVersion: 2
-        x: 176
-        y: 32
-        width: 32
-        height: 32
+        x: 766
+        y: 2174
+        width: 516
+        height: 484
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -258,8 +271,113 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 90121ad06180ca04b90d9c7578af2672
-      internalID: -66905749
+      spriteID: a1ff095d065452f4a9875e76c6d63e8d
+      internalID: 736684732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles 1_8
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 2174
+        width: 516
+        height: 484
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46160993527e74d40a8a7cfb28524a47
+      internalID: 1436171195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles 1_9
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 1406
+        width: 516
+        height: 484
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e69a9a9ec7597d4fa599b276a0a8689
+      internalID: -1997951447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles 1_10
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 1406
+        width: 516
+        height: 484
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1ec0bb8607ba2e4c8de9c8ce69503f0
+      internalID: -1325537381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles 1_11
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 1406
+        width: 516
+        height: 484
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f7ab1d892247f248836225012cbc796
+      internalID: -1145171267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tiles 1_12
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 766
+        width: 516
+        height: 484
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feb13d7cd35bb2f4e90bee018cb541a0
+      internalID: -521532560
       vertices: []
       indices: 
       edges: []
@@ -275,14 +393,19 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      temp_tiles - Copy_0: 1784834504
-      temp_tiles - Copy_1: 428597244
-      temp_tiles - Copy_2: -1221316801
-      temp_tiles - Copy_3: 1320010207
-      temp_tiles - Copy_4: 1846610632
-      temp_tiles - Copy_5: -688876269
-      temp_tiles - Copy_6: -491436603
-      temp_tiles - Copy_7: -66905749
+      Tiles 1_0: -244698011
+      Tiles 1_1: 569640674
+      Tiles 1_10: -1325537381
+      Tiles 1_11: -1145171267
+      Tiles 1_12: -521532560
+      Tiles 1_2: -1485545768
+      Tiles 1_3: 1751970577
+      Tiles 1_4: -1697567972
+      Tiles 1_5: -1648924029
+      Tiles 1_6: -116189095
+      Tiles 1_7: 736684732
+      Tiles 1_8: 1436171195
+      Tiles 1_9: -1997951447
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
