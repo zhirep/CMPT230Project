@@ -91,6 +91,7 @@ public class SlimeMovement : MonoBehaviour
     void Die() {
         if (myBodyCollider.IsTouchingLayers(LayerMask.GetMask("Water"))) {
             isAlive = false;
+            myAnimator.SetBool("Death", true);
             Debug.Log("You died");
             Invoke("ReloadScene", loadDelay);
         }
