@@ -23,11 +23,13 @@ public class SlimeMovement : MonoBehaviour
     CapsuleCollider2D myBodyCollider; 
     bool isAlive = true;
     float loadDelay = 0.5f;
+    private SFX sfx;
 
     void Start()
     {
         myAnimator = GetComponent<Animator>();
         myBodyCollider = GetComponent<CapsuleCollider2D>();
+        sfx = GetComponent<SFX>();
     }
 
     void Update()
@@ -55,6 +57,7 @@ public class SlimeMovement : MonoBehaviour
             {
                 //hold for full power
                 rb.velocity = new Vector2(rb.velocity.x, jumpPower);
+                sfx.PlayJump();
             }
             else if (context.canceled)
             {
@@ -89,9 +92,17 @@ public class SlimeMovement : MonoBehaviour
     }
 
     void Die() {
+        if (!isAlive) return;
+
         if (myBodyCollider.IsTouchingLayers(LayerMask.GetMask("Water"))) {
+
             isAlive = false;
-            Debug.Log("You died");
+            myAnimator.SetBool("Death", true);
+            sfx.PlayHitHurt();
+            rb.velocity = Vector2.zero;
+            rb.isKinematic = true;
+            myBodyCollider.enabled = false;
+
             Invoke("ReloadScene", loadDelay);
         }
 
