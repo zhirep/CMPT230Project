@@ -78,6 +78,9 @@ public class SlimeMovement : MonoBehaviour
 
         #region INPUT HANDLER
         _moveInput.x = Input.GetAxisRaw("Horizontal");
+        bool isMoving = Mathf.Abs(_moveInput.x) > 0.1f;
+        myAnimator.SetBool("isWalking", isMoving);
+
         _moveInput.y = Input.GetAxisRaw("Vertical");
 
         if (_moveInput.x != 0)
@@ -102,6 +105,7 @@ public class SlimeMovement : MonoBehaviour
 			if (Physics2D.OverlapBox(groundCheckPos.position, groundCheckSize, 0, groundLayer) && !isJumping) //checks if set box overlaps with ground
 			{
 				LastOnGroundTime = data.coyoteTime; //if so sets the lastGrounded to coyoteTime
+                myAnimator.SetBool("Jump", isJumping);
             }		
 
 			//Right Wall Check
@@ -158,6 +162,8 @@ public class SlimeMovement : MonoBehaviour
 			WallJump(_lastWallJumpDir);
 		}
 
+        myAnimator.SetFloat("yvelocity", rb.velocity.y);
+
         #endregion
 
         #region SLIDE CHECKS
@@ -203,6 +209,7 @@ public class SlimeMovement : MonoBehaviour
 			SetGravityScale(data.gravityScale);
 		}
 		#endregion
+
     }
 
     void FixedUpdate()
@@ -298,6 +305,7 @@ public class SlimeMovement : MonoBehaviour
         if(rb.velocity.y < 0)
             force -= rb.velocity.y;
         rb.AddForce(Vector2.up * force, ForceMode2D.Impulse);
+        myAnimator.SetBool("Jump", true);
         #endregion
 
     }
