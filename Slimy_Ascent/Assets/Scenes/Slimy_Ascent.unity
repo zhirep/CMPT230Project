@@ -593,7 +593,7 @@ GameObject:
   m_Component:
   - component: {fileID: 263447813}
   m_Layer: 7
-  m_Name: WallCheck
+  m_Name: FrontWallCheck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -608,7 +608,7 @@ Transform:
   m_GameObject: {fileID: 263447812}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.531, y: -0.098, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12047,7 +12047,7 @@ Transform:
   m_GameObject: {fileID: 1854535300}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.19, y: 8.27, z: 0}
+  m_LocalPosition: {x: -0.92, y: 5.2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12222,6 +12222,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1981717697
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1981717698}
+  m_Layer: 7
+  m_Name: BackWallCheck
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1981717698
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1981717697}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.53, y: -0.094, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2132853526}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2132853523
 GameObject:
   m_ObjectHideFlags: 0
@@ -12327,12 +12358,13 @@ Transform:
   m_GameObject: {fileID: 2132853523}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.3, y: 7.42, z: 0}
+  m_LocalPosition: {x: -0.3, y: 4.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 296167644}
   - {fileID: 263447813}
+  - {fileID: 1981717698}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!50 &2132853527
@@ -12351,16 +12383,16 @@ Rigidbody2D:
   m_LinearDrag: 0
   m_AngularDrag: 0.05
   m_GravityScale: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 904b5cdfa2710b344ba37c422b8e78de, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_Interpolate: 1
+  m_SleepingMode: 0
+  m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!70 &2132853528
 CapsuleCollider2D:
@@ -12409,14 +12441,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1243ff7613d54bf40b2f25cfdc7e71ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  data: {fileID: 11400000, guid: d4eba8f6a68192342a0b939e8429e119, type: 2}
   rb: {fileID: 2132853527}
-  movementSpeed: 5
-  jumpPower: 10
-  groundCheckPos: {fileID: 383270951}
-  groundCheckSize: {x: 0.5, y: 0.5}
+  groundCheckPos: {fileID: 296167644}
+  groundCheckSize: {x: 0.9, y: 0.04}
+  frontWallCheckPoint: {fileID: 263447813}
+  backWallCheckPoint: {fileID: 1981717698}
+  wallCheckSize: {x: 0.04, y: 0.3}
   groundLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 64
 --- !u!114 &2132853530
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12443,19 +12477,7 @@ MonoBehaviour:
       m_Calls: []
   m_ActionEvents:
   - m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2132853529}
-        m_TargetAssemblyTypeName: SlimeMovement, Assembly-CSharp
-        m_MethodName: Move
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
     m_ActionId: 72449a35-4c50-4516-b751-2dadcc08e34d
     m_ActionName: Player/Move[/Keyboard/w,/Keyboard/upArrow,/Keyboard/s,/Keyboard/downArrow,/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow,/mayflash
       limited MAYFLASH GameCube Controller Adapter/stick,/mayflash limited MAYFLASH
@@ -12465,7 +12487,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 2132853529}
         m_TargetAssemblyTypeName: SlimeMovement, Assembly-CSharp
-        m_MethodName: Jump
+        m_MethodName: JumpInput
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -12557,10 +12579,7 @@ SceneRoots:
   - {fileID: 1854535303}
   - {fileID: 2132853526}
   - {fileID: 1401949681}
-
   - {fileID: 941217442}
-
   - {fileID: 1804835473}
   - {fileID: 145606207}
   - {fileID: 1867260694}
-
