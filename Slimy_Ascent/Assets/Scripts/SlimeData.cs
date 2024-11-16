@@ -57,6 +57,7 @@ public class SlimeData : ScriptableObject
 	[Header("Slide")]
 	public float slideSpeed;
 	public float slideAccel;
+	public float SlideGravityScale = 0.5f;
 
 	[Header("Assists")]
 	[Range(0.01f, 0.5f)] public float coyoteTime; //Grace period after falling off a platform, where you can still jump

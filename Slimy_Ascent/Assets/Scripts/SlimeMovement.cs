@@ -48,8 +48,10 @@ public class SlimeMovement : MonoBehaviour
     #region GENERAL PARAMETERS
     Animator myAnimator;
     CapsuleCollider2D myBodyCollider; 
+    BoxCollider2D myWallCollider;
     bool isAlive = true;
     float loadDelay = 0.3f;
+    //float gravityScaleAtStart;
     private SFX sfx;
     #endregion
 
@@ -58,6 +60,8 @@ public class SlimeMovement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         myAnimator = GetComponent<Animator>();
         myBodyCollider = GetComponent<CapsuleCollider2D>();
+        myWallCollider = GetComponent<BoxCollider2D>();
+        //gravityScaleAtStart = rb.gravityScale;
         sfx = GetComponent<SFX>();
     }
     void Start()
@@ -177,6 +181,7 @@ public class SlimeMovement : MonoBehaviour
 		//Higher gravity if we've released the jump input or are falling
 		if (isSliding)
 		{
+            //myAnimator.SetBool("sliding", isSliding);
 			SetGravityScale(0);
 		}
 		else if (rb.velocity.y < 0 && _moveInput.y < 0)
@@ -196,10 +201,10 @@ public class SlimeMovement : MonoBehaviour
 		{
 			SetGravityScale(data.gravityScale * data.jumpHangGravityMult);
 		}
-		else if (rb.velocity.y < 0)
+        else if (rb.velocity.y < 0)
 		{
 			//Higher gravity if falling
-			SetGravityScale(data.gravityScale * data.fallGravityMult);
+			SetGravityScale(data.gravityScale);
 			//Caps maximum fall speed, so when falling over large distances we don't accelerate to insanely high speeds
 			rb.velocity = new Vector2(rb.velocity.x, Mathf.Max(rb.velocity.y, -data.maxFallSpeed));
 		}
@@ -306,6 +311,7 @@ public class SlimeMovement : MonoBehaviour
             force -= rb.velocity.y;
         rb.AddForce(Vector2.up * force, ForceMode2D.Impulse);
         myAnimator.SetBool("Jump", true);
+
         #endregion
 
     }
@@ -397,7 +403,7 @@ public class SlimeMovement : MonoBehaviour
     }
     private bool CanSlide()
     {
-        if (LastOnWallTime > 0 && !isJumping && isWallJumping && LastOnGroundTime <= 0){
+        if (myWallCollider.IsTouchingLayers(LayerMask.GetMask("Wall"))){
             return true;
         } else {
             return false;
