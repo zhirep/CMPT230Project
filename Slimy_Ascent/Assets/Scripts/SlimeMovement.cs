@@ -181,7 +181,7 @@ public class SlimeMovement : MonoBehaviour
 		//Higher gravity if we've released the jump input or are falling
 		if (isSliding)
 		{
-            //myAnimator.SetBool("sliding", isSliding);
+            myAnimator.SetBool("sliding", isSliding);
 			SetGravityScale(0);
 		}
 		else if (rb.velocity.y < 0 && _moveInput.y < 0)
@@ -212,6 +212,7 @@ public class SlimeMovement : MonoBehaviour
 		{
 			//Default gravity if standing on a platform or moving upwards
 			SetGravityScale(data.gravityScale);
+            myAnimator.SetBool("sliding", isSliding);
 		}
 		#endregion
 
