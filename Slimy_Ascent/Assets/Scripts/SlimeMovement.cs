@@ -167,21 +167,15 @@ public class SlimeMovement : MonoBehaviour
 		}
 
         myAnimator.SetFloat("yvelocity", rb.velocity.y);
-        myAnimator.SetBool("Jump", isJumping && !isSliding);
-        myAnimator.SetBool("sliding", isSliding);
 
         #endregion
 
         #region SLIDE CHECKS
-        if (CanSlide() && ((LastOnWallLeftTime > 0 && _moveInput.x < 0) || (LastOnWallRightTime > 0 && _moveInput.x > 0)))
-        {
-            isSliding = true;
-        }
-        else
-        {
-            isSliding = false;
-        }
-        #endregion
+		if (CanSlide() && ((LastOnWallLeftTime > 0 && _moveInput.x < 0) || (LastOnWallRightTime > 0 && _moveInput.x > 0)))
+			isSliding = true;
+		else
+			isSliding = false;
+		#endregion
 
         #region GRAVITY
 		//Higher gravity if we've released the jump input or are falling
@@ -347,17 +341,17 @@ public class SlimeMovement : MonoBehaviour
 
     }
     private void Slide()
-    {
-        //Works the same as the Run but only in the y-axis
-        //THis seems to work fine, buit maybe you'll find a better way to implement a slide into this system
-        float speedDif = data.slideSpeed - rb.velocity.y;
-        float movement = speedDif * data.slideAccel;
-        //So, we clamp the movement here to prevent any over corrections (these aren't noticeable in the Run)
-        //The force applied can't be greater than the (negative) speedDifference * by how many times a second FixedUpdate() is called. For more info research how force are applied to rigidbodies.
-        movement = Mathf.Clamp(movement, -Mathf.Abs(speedDif) * (1 / Time.fixedDeltaTime), Mathf.Abs(speedDif) * (1 / Time.fixedDeltaTime));
+	{
+		//Works the same as the Run but only in the y-axis
+		//THis seems to work fine, buit maybe you'll find a better way to implement a slide into this system
+		float speedDif = data.slideSpeed - rb.velocity.y;	
+		float movement = speedDif * data.slideAccel;
+		//So, we clamp the movement here to prevent any over corrections (these aren't noticeable in the Run)
+		//The force applied can't be greater than the (negative) speedDifference * by how many times a second FixedUpdate() is called. For more info research how force are applied to rigidbodies.
+		movement = Mathf.Clamp(movement, -Mathf.Abs(speedDif)  * (1 / Time.fixedDeltaTime), Mathf.Abs(speedDif) * (1 / Time.fixedDeltaTime));
 
-        rb.AddForce(movement * Vector2.up);;
-    }
+		rb.AddForce(movement * Vector2.up);
+	}
 
     #region GENERAL METHODS
     void Die() {
