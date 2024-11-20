@@ -48,8 +48,10 @@ public class SlimeMovement : MonoBehaviour
     #region GENERAL PARAMETERS
     Animator myAnimator;
     CapsuleCollider2D myBodyCollider; 
+    BoxCollider2D myWallCollider;
     bool isAlive = true;
     float loadDelay = 0.3f;
+    //float gravityScaleAtStart;
     private SFX sfx;
     #endregion
 
@@ -58,6 +60,8 @@ public class SlimeMovement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         myAnimator = GetComponent<Animator>();
         myBodyCollider = GetComponent<CapsuleCollider2D>();
+        myWallCollider = GetComponent<BoxCollider2D>();
+        //gravityScaleAtStart = rb.gravityScale;
         sfx = GetComponent<SFX>();
     }
     void Start()
@@ -78,6 +82,9 @@ public class SlimeMovement : MonoBehaviour
 
         #region INPUT HANDLER
         _moveInput.x = Input.GetAxisRaw("Horizontal");
+        bool isMoving = Mathf.Abs(_moveInput.x) > 0.1f;
+        myAnimator.SetBool("isWalking", isMoving);
+
         _moveInput.y = Input.GetAxisRaw("Vertical");
 
         if (_moveInput.x != 0)
@@ -102,6 +109,7 @@ public class SlimeMovement : MonoBehaviour
 			if (Physics2D.OverlapBox(groundCheckPos.position, groundCheckSize, 0, groundLayer) && !isJumping) //checks if set box overlaps with ground
 			{
 				LastOnGroundTime = data.coyoteTime; //if so sets the lastGrounded to coyoteTime
+                myAnimator.SetBool("Jump", isJumping);
             }		
 
 			//Right Wall Check
@@ -158,6 +166,8 @@ public class SlimeMovement : MonoBehaviour
 			WallJump(_lastWallJumpDir);
 		}
 
+        myAnimator.SetFloat("yvelocity", rb.velocity.y);
+
         #endregion
 
         #region SLIDE CHECKS
@@ -171,6 +181,7 @@ public class SlimeMovement : MonoBehaviour
 		//Higher gravity if we've released the jump input or are falling
 		if (isSliding)
 		{
+            myAnimator.SetBool("sliding", isSliding);
 			SetGravityScale(0);
 		}
 		else if (rb.velocity.y < 0 && _moveInput.y < 0)
@@ -190,10 +201,10 @@ public class SlimeMovement : MonoBehaviour
 		{
 			SetGravityScale(data.gravityScale * data.jumpHangGravityMult);
 		}
-		else if (rb.velocity.y < 0)
+        else if (rb.velocity.y < 0)
 		{
 			//Higher gravity if falling
-			SetGravityScale(data.gravityScale * data.fallGravityMult);
+			SetGravityScale(data.gravityScale);
 			//Caps maximum fall speed, so when falling over large distances we don't accelerate to insanely high speeds
 			rb.velocity = new Vector2(rb.velocity.x, Mathf.Max(rb.velocity.y, -data.maxFallSpeed));
 		}
@@ -201,8 +212,10 @@ public class SlimeMovement : MonoBehaviour
 		{
 			//Default gravity if standing on a platform or moving upwards
 			SetGravityScale(data.gravityScale);
+            myAnimator.SetBool("sliding", isSliding);
 		}
 		#endregion
+
     }
 
     void FixedUpdate()
@@ -298,6 +311,8 @@ public class SlimeMovement : MonoBehaviour
         if(rb.velocity.y < 0)
             force -= rb.velocity.y;
         rb.AddForce(Vector2.up * force, ForceMode2D.Impulse);
+        myAnimator.SetBool("Jump", true);
+
         #endregion
 
     }
@@ -389,7 +404,7 @@ public class SlimeMovement : MonoBehaviour
     }
     private bool CanSlide()
     {
-        if (LastOnWallTime > 0 && !isJumping && isWallJumping && LastOnGroundTime <= 0){
+        if (myWallCollider.IsTouchingLayers(LayerMask.GetMask("Wall"))){
             return true;
         } else {
             return false;
