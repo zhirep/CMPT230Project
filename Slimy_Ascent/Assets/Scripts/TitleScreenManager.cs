@@ -19,5 +19,6 @@ public class TitleScreenManager : MonoBehaviour
     public void ExitGame()
     {
         Application.Quit();
+        Debug.Log("Exiting");
     }
 }
