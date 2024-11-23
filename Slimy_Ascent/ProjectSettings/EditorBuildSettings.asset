@@ -9,12 +9,15 @@ EditorBuildSettings:
     path: Assets/Scenes/TitleScreen.unity
     guid: 65dd3c0568f1dba4f8bbbb38458ab30f
   - enabled: 1
+    path: Assets/Scenes/Tutorial.unity
+    guid: 180f9f95d727d4a4591ebd80389cc942
+  - enabled: 1
     path: Assets/Scenes/Slimy_Ascent.unity
     guid: 2cda990e2423bbf4892e6590ba056729
-  - enabled: 1
-    path: Assets/Scenes/Slimy_Ascent 1.unity
-    guid: ce05246ee7092b44eabc68986d83f11b
   - enabled: 0
     path: Assets/Scenes/Slimy_Ascent level 2.unity
     guid: de691a6ccc4578a4bbfe0557e706035b
+  - enabled: 1
+    path: Assets/Scenes/Slimy_Ascent 1.unity
+    guid: ce05246ee7092b44eabc68986d83f11b
   m_configObjects: {}
