@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 8a93a9256e140054098af58e99df9b33
+guid: 9fe4990c3dffd7f4384ac390e51f2180
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -48,7 +48,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 15
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -110,13 +110,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Tiles (plains)_0
+      name: Spikes (sideways) 1_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 46
-        width: 16
-        height: 15
+        x: 6
+        y: 50
+        width: 18
+        height: 14
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -124,20 +124,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1c6291da4d795844690be910b5c646de
-      internalID: 625758828
+      spriteID: 15d224dbb13706f4dba2142224b04cc6
+      internalID: -1146101995
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tiles (plains)_1
+      name: Spikes (sideways) 1_1
       rect:
         serializedVersion: 2
-        x: 25
-        y: 46
-        width: 16
-        height: 15
+        x: 6
+        y: 34
+        width: 18
+        height: 14
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -145,20 +145,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cd4d82a66d5be7947a21190ad8faf309
-      internalID: 167069212
+      spriteID: 0e48b918255824d4782ba80f5f225d6e
+      internalID: -1408610340
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tiles (plains)_2
+      name: Spikes (sideways) 1_2
       rect:
         serializedVersion: 2
-        x: 43
-        y: 46
-        width: 16
-        height: 15
+        x: 8
+        y: 16
+        width: 18
+        height: 14
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -166,20 +166,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c13cc8684fa056c4ebb422b1d722341b
-      internalID: -810290381
+      spriteID: bfddb6f614eadbf47800ca884f6509ac
+      internalID: 64259353
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tiles (plains)_3
+      name: Spikes (sideways) 1_3
       rect:
         serializedVersion: 2
-        x: 5
-        y: 27
-        width: 16
-        height: 15
+        x: 8
+        y: 0
+        width: 18
+        height: 14
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -187,92 +187,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ce41985a3c2cb6949bf01226a26dc45f
-      internalID: 48090280
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Tiles (plains)_4
-      rect:
-        serializedVersion: 2
-        x: 24
-        y: 27
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: d31542102d6fc344c9ebb8b3522ab903
-      internalID: -1588712430
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Tiles (plains)_5
-      rect:
-        serializedVersion: 2
-        x: 43
-        y: 27
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: fc56baa0ab2c2814f8373dd20431a898
-      internalID: -1376281054
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Tiles (plains)_6
-      rect:
-        serializedVersion: 2
-        x: 5
-        y: 9
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 945697be935ce844b9cc04af5d09e843
-      internalID: 149493518
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Tiles (plains)_7
-      rect:
-        serializedVersion: 2
-        x: 24
-        y: 9
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 04b1b365bff41b043a9f8617ea5b7cd5
-      internalID: -458190846
+      spriteID: 77a8cf8fc148e414ba93d768f1b2109a
+      internalID: -1830719329
       vertices: []
       indices: 
       edges: []
@@ -288,14 +204,10 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      Tiles (plains)_0: 625758828
-      Tiles (plains)_1: 167069212
-      Tiles (plains)_2: -810290381
-      Tiles (plains)_3: 48090280
-      Tiles (plains)_4: -1588712430
-      Tiles (plains)_5: -1376281054
-      Tiles (plains)_6: 149493518
-      Tiles (plains)_7: -458190846
+      Spikes (sideways) 1_0: -1146101995
+      Spikes (sideways) 1_1: -1408610340
+      Spikes (sideways) 1_2: 64259353
+      Spikes (sideways) 1_3: -1830719329
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
