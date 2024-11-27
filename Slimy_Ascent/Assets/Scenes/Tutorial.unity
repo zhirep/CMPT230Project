@@ -167232,8 +167232,8 @@ GameObject:
   - component: {fileID: 2132853527}
   - component: {fileID: 2132853529}
   - component: {fileID: 2132853530}
-  - component: {fileID: 2132853531}
   - component: {fileID: 2132853533}
+  - component: {fileID: 2132853534}
   m_Layer: 7
   m_Name: Slime
   m_TagString: Player
@@ -167522,20 +167522,6 @@ MonoBehaviour:
   m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
---- !u!114 &2132853531
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2132853523}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 29eae24b45c448a4a89c9d028a96df32, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  jump: {fileID: 145606206}
-  hitHurt: {fileID: 1867260693}
 --- !u!61 &2132853533
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -167581,6 +167567,20 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 1.3937913, y: 0.44876766}
   m_EdgeRadius: 0
+--- !u!114 &2132853534
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2132853523}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29eae24b45c448a4a89c9d028a96df32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  jumpSFX: {fileID: 145606206}
+  deathSFX: {fileID: 1867260693}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

@@ -312,6 +312,7 @@ public class SlimeMovement : MonoBehaviour
             force -= rb.velocity.y;
         rb.AddForce(Vector2.up * force, ForceMode2D.Impulse);
         myAnimator.SetBool("Jump", true);
+        sfx.PlayjumpSFX();
 
         #endregion
 
@@ -361,7 +362,7 @@ public class SlimeMovement : MonoBehaviour
 
             isAlive = false;
             myAnimator.SetBool("Death", true);
-            sfx.PlayHitHurt();
+            sfx.PlaydeathSFX();
             rb.velocity = Vector2.zero;
             rb.isKinematic = true;
             myBodyCollider.enabled = false;

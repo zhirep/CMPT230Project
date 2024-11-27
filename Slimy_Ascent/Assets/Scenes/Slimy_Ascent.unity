@@ -198,7 +198,7 @@ TilemapRenderer:
   m_SortingLayer: 4
   m_SortingOrder: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0.100000024, y: 0.009473681, z: 0}
+  m_ChunkCullingBounds: {x: 0.043157876, y: 0.009473681, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
@@ -15467,8 +15467,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 29eae24b45c448a4a89c9d028a96df32, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  jump: {fileID: 145606206}
-  hitHurt: {fileID: 1867260693}
+  jumpSFX: {fileID: 145606206}
+  deathSFX: {fileID: 1867260693}
 --- !u!61 &2132853533
 BoxCollider2D:
   m_ObjectHideFlags: 0
