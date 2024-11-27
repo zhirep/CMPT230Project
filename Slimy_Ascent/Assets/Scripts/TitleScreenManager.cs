@@ -6,7 +6,7 @@ public class TitleScreenManager : MonoBehaviour
     // Method to start the game
     public void StartGame()
     {
-        SceneManager.LoadScene("Slimy_Ascent");
+        SceneManager.LoadScene("Tutorial");
     }
 
     // Method to open options
