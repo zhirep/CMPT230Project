@@ -62,7 +62,10 @@ public class SlimeData : ScriptableObject
 	[Header("Assists")]
 	[Range(0.01f, 0.5f)] public float coyoteTime; //Grace period after falling off a platform, where you can still jump
 	[Range(0.01f, 0.5f)] public float jumpInputBufferTime; //Grace period after pressing jump where a jump will be automatically performed once the requirements (eg. being grounded) are met.
-	
+
+
+    [Header("Spawn Point")]
+    public Vector3 spawnPoint = new Vector3(-0.3f, 4.5f, 0f);
 
     private void OnValidate()
     {
