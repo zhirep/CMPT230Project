@@ -81,4 +81,9 @@ public class escapemenu : MonoBehaviour
             AudioListener.pause = false; // Resume all audio
         }
     }
+
+    public void ExitGame()
+    {
+        Application.Quit();
+    }
 }

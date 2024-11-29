@@ -43,3 +43,4 @@ MonoBehaviour:
   SlideGravityScale: 0.5
   coyoteTime: 0.111
   jumpInputBufferTime: 0.026
+  spawnPoint: {x: -0.3, y: 5, z: 0}
