@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Slimy_Ascent/Assets/Sprites/UI AND TITLE STUFF/Fairy Sprite.png.meta
 guid: 6072974d05c7cd74aabd88da72fb5c3f
+========
+guid: f2c2962f4732a4a4fa82b6a9b0fc4d0b
+>>>>>>>> origin/Zhire:Slimy_Ascent/Assets/Sprites/UI AND TITLE STUFF/speech bubble.png.meta
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -48,7 +52,11 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
+<<<<<<<< HEAD:Slimy_Ascent/Assets/Sprites/UI AND TITLE STUFF/Fairy Sprite.png.meta
   spritePixelsToUnits: 15
+========
+  spritePixelsToUnits: 7
+>>>>>>>> origin/Zhire:Slimy_Ascent/Assets/Sprites/UI AND TITLE STUFF/speech bubble.png.meta
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1

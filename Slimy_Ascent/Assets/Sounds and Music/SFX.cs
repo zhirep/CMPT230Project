@@ -4,16 +4,16 @@ using UnityEngine;
 
 public class SFX : MonoBehaviour
 {
-    public AudioSource jump;
-    public AudioSource hitHurt; // Public AudioSource for hitHurt sound
+    public AudioSource jumpSFX;
+    public AudioSource deathSFX; // Public AudioSource for hitHurt sound
 
-    public void PlayJump()
+    public void PlayjumpSFX()
     {
-        jump.Play();
+        jumpSFX.Play();
     }
 
-    public void PlayHitHurt()
+    public void PlaydeathSFX()
     {
-        hitHurt.Play();
+        deathSFX.Play();
     }
 }

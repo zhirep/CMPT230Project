@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 8a93a9256e140054098af58e99df9b33
+guid: 25c2b23f52000de4c9ac93f8296ef8da
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -110,13 +110,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Tiles (plains)_0
+      name: UI buttons_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 46
-        width: 16
-        height: 15
+        x: 8
+        y: 298
+        width: 114
+        height: 46
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -124,20 +124,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1c6291da4d795844690be910b5c646de
-      internalID: 625758828
+      spriteID: 6f083101bc24a674eb1540cae69bc5fc
+      internalID: -1985884115
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tiles (plains)_1
+      name: UI buttons_1
       rect:
         serializedVersion: 2
-        x: 25
-        y: 46
-        width: 16
-        height: 15
+        x: 136
+        y: 298
+        width: 114
+        height: 46
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -145,20 +145,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cd4d82a66d5be7947a21190ad8faf309
-      internalID: 167069212
+      spriteID: a0f8bbea52ddf2244813c1d3e54e7f9f
+      internalID: 494685357
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tiles (plains)_2
+      name: UI buttons_2
       rect:
         serializedVersion: 2
-        x: 43
-        y: 46
-        width: 16
-        height: 15
+        x: 8
+        y: 170
+        width: 114
+        height: 46
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -166,20 +166,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c13cc8684fa056c4ebb422b1d722341b
-      internalID: -810290381
+      spriteID: 0a7c26e18c2feb04794f20e701c312e6
+      internalID: 386993987
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tiles (plains)_3
+      name: UI buttons_3
       rect:
         serializedVersion: 2
-        x: 5
-        y: 27
-        width: 16
-        height: 15
+        x: 136
+        y: 170
+        width: 114
+        height: 46
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -187,20 +187,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ce41985a3c2cb6949bf01226a26dc45f
-      internalID: 48090280
+      spriteID: b0cb871e2d2921841afe54e1f946bdaa
+      internalID: -542881881
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Tiles (plains)_4
+      name: UI buttons_4
       rect:
         serializedVersion: 2
-        x: 24
-        y: 27
-        width: 16
-        height: 15
+        x: 8
+        y: 42
+        width: 114
+        height: 46
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -208,71 +208,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d31542102d6fc344c9ebb8b3522ab903
-      internalID: -1588712430
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Tiles (plains)_5
-      rect:
-        serializedVersion: 2
-        x: 43
-        y: 27
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: fc56baa0ab2c2814f8373dd20431a898
-      internalID: -1376281054
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Tiles (plains)_6
-      rect:
-        serializedVersion: 2
-        x: 5
-        y: 9
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 945697be935ce844b9cc04af5d09e843
-      internalID: 149493518
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Tiles (plains)_7
-      rect:
-        serializedVersion: 2
-        x: 24
-        y: 9
-        width: 16
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 04b1b365bff41b043a9f8617ea5b7cd5
-      internalID: -458190846
+      spriteID: 1767dc8274a68a5488e8bb7b511780d3
+      internalID: -567111833
       vertices: []
       indices: 
       edges: []
@@ -288,14 +225,11 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      Tiles (plains)_0: 625758828
-      Tiles (plains)_1: 167069212
-      Tiles (plains)_2: -810290381
-      Tiles (plains)_3: 48090280
-      Tiles (plains)_4: -1588712430
-      Tiles (plains)_5: -1376281054
-      Tiles (plains)_6: 149493518
-      Tiles (plains)_7: -458190846
+      UI buttons_0: -1985884115
+      UI buttons_1: 494685357
+      UI buttons_2: 386993987
+      UI buttons_3: -542881881
+      UI buttons_4: -567111833
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

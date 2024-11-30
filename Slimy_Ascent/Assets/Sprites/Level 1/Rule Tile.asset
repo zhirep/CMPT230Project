@@ -124,10 +124,11 @@ MonoBehaviour:
   - m_Id: 7
     m_Sprites:
     - {fileID: -521532560, guid: 077f0f3f20d03df4fa420dab1d6c0583, type: 3}
+    - {fileID: 167069212, guid: 03896a31926dfd44c9af46f75a44a725, type: 3}
     m_GameObject: {fileID: 0}
     m_MinAnimationSpeed: 1
     m_MaxAnimationSpeed: 1
-    m_PerlinScale: 0.5
+    m_PerlinScale: 0.79
     m_Output: 1
     m_ColliderType: 1
     m_RandomTransform: 2

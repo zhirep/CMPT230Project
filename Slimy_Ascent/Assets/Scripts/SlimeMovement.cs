@@ -312,6 +312,7 @@ public class SlimeMovement : MonoBehaviour
             force -= rb.velocity.y;
         rb.AddForce(Vector2.up * force, ForceMode2D.Impulse);
         myAnimator.SetBool("Jump", true);
+        sfx.PlayjumpSFX();
 
         #endregion
 
@@ -354,21 +355,30 @@ public class SlimeMovement : MonoBehaviour
 	}
 
     #region GENERAL METHODS
-    void Die() {
+    void Die()
+    {
         if (!isAlive) return;
 
-        if (myBodyCollider.IsTouchingLayers(LayerMask.GetMask("Water"))) {
-
+        if (myBodyCollider.IsTouchingLayers(LayerMask.GetMask("Water")))
+        {
             isAlive = false;
             myAnimator.SetBool("Death", true);
-            sfx.PlayHitHurt();
+            sfx.PlaydeathSFX();
             rb.velocity = Vector2.zero;
             rb.isKinematic = true;
             myBodyCollider.enabled = false;
 
-            Invoke("ReloadScene", loadDelay);
+            Invoke("Respawn", loadDelay);
         }
+    }
 
+    void Respawn()
+    {
+        transform.position = data.spawnPoint;
+        rb.isKinematic = false;
+        myBodyCollider.enabled = true;
+        isAlive = true;
+        myAnimator.SetBool("Death", false);
     }
 
     public void SetGravityScale(float scale)
