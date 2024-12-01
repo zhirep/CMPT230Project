@@ -23,7 +23,14 @@ public class levelLoader : MonoBehaviour
         {
            
            Debug.Log(SceneManager.GetActiveScene().name);
-           SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+            if ((SceneManager.GetActiveScene().buildIndex + 1) != 4)
+            {
+                SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+            }
+            else {
+                SceneManager.LoadScene("TitleScreen");
+            }
+           
         }
     }
 }
