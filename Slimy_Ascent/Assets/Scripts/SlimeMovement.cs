@@ -50,7 +50,7 @@ public class SlimeMovement : MonoBehaviour
     CapsuleCollider2D myBodyCollider; 
     BoxCollider2D myWallCollider;
     bool isAlive = true;
-    float loadDelay = 0.3f;
+    float loadDelay = 0.25f;
     //float gravityScaleAtStart;
     private SFX sfx;
     #endregion

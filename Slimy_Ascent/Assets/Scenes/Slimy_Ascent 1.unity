@@ -663,6 +663,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: 15, y: 7, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 7
+      m_TileSpriteIndex: 7
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 2, y: 9, z: 0}
     second:
       serializedVersion: 2
@@ -1429,7 +1439,7 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: 7d5038c0e04911d449cbe2732a19213b, type: 2}
   - m_RefCount: 11
     m_Data: {fileID: 11400000, guid: 7b916f19557869444b4b11ae44d4b4c8, type: 2}
-  - m_RefCount: 7
+  - m_RefCount: 8
     m_Data: {fileID: 11400000, guid: 4433b7e6f7b3b1d4a8df892d9bee3eac, type: 2}
   m_TileSpriteArray:
   - m_RefCount: 5
@@ -1446,10 +1456,10 @@ Tilemap:
     m_Data: {fileID: -458190846, guid: 03896a31926dfd44c9af46f75a44a725, type: 3}
   - m_RefCount: 11
     m_Data: {fileID: 1455239545, guid: 98896d0289a717c40b3499f3340a9b95, type: 3}
-  - m_RefCount: 7
+  - m_RefCount: 8
     m_Data: {fileID: 1800098228, guid: 98896d0289a717c40b3499f3340a9b95, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 93
+  - m_RefCount: 94
     m_Data:
       e00: 1
       e01: 0
@@ -1468,7 +1478,7 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 93
+  - m_RefCount: 94
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -28515,7 +28525,7 @@ BoxCollider2D:
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: -0.109503746, y: 1.8258657}
+  m_Offset: {x: -0.109503746, y: 0.2167821}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -28526,7 +28536,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 1.5331821, y: 5.252363}
+  m_Size: {x: 1.5331821, y: 2.034196}
   m_EdgeRadius: 0
 --- !u!114 &941217444
 MonoBehaviour:
