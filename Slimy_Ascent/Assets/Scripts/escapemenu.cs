@@ -55,6 +55,7 @@ public class escapemenu : MonoBehaviour
 
     public void OpenSettingsMenu()
     {
+        Debug.Log("Settings opened");
         if (menu != null && settings != null)
         {
             menu.SetActive(false);
